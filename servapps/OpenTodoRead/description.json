@@ -1,0 +1,19 @@
+{
+  "name": "OpenTodo Read",
+  "description": "A self-hosted reader: everything you follow, down to five articles a day, and a memory of what you keep.",
+  "longDescription": "<p>OpenTodo Read is an open-source (AGPL-3.0) reader you host yourself: one small container with the web app and a SQLite database. It fetches the feeds, blogs, sites, newsletters and podcasts you follow, puts them in order with rules you can read, and picks five articles a day. What you keep stays in a memory you can search by meaning, with highlights and notes.</p><p>It is for one person and works without any AI. If you want one, choose Anthropic, OpenAI, Gemini or a model on your own network.</p><p>The first visit asks for the setup code Cosmos shows after the install, then you make your account.</p><p>Documentation: <a href=\"https://github.com/OpenTodoApp/OpenTodoRead/blob/main/docs/install.md#cosmos\">install guide</a></p>",
+  "tags": [
+    "rss",
+    "reader",
+    "feeds",
+    "news",
+    "podcasts",
+    "self-hosted"
+  ],
+  "repository": "https://github.com/OpenTodoApp/OpenTodoRead",
+  "image": "ghcr.io/opentodoapp/opentodoread:latest",
+  "supported_architectures": [
+    "amd64",
+    "arm64"
+  ]
+}
